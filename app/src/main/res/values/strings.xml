@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Tracker Pro Live</string>
+    <string name="btn_map">Visualiser le trajet</string>
+    <string name="gps_status">Statut du GPS : Actif</string>
+    <string name="wait_gps">Recherche du signal GPS...</string>
+</resources>
